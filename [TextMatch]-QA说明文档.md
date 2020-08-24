@@ -123,7 +123,7 @@ def test_akw_match(testword):
 
 
 if __name__ == '__main__':
-    testword = "神仙税多少钱"
+    testword = "神仙水多少钱"
     test_qkw_match(testword)
     testword = "799"
     test_akw_match(testword)
